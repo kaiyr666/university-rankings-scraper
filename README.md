@@ -1,6 +1,12 @@
 # University Rankings Scraper Agent
 
-An AI agent that uses **GPT-4o-mini**, **Playwright**, and **Supabase** to scrape the [QS World University Rankings](https://www.topuniversities.com/world-university-rankings) and store all universities in a PostgreSQL database.
+An AI agent that uses **GPT-4o-mini**, **Playwright**, and **Supabase** to scrape the [QS World University Rankings](https://www.topuniversities.com/world-university-rankings) and store all universities in a PostgreSQL  database.
+
+AI agent that scrapes QS World University Rankings and loads ~1,500 university records into Postgres.
+Built to practice agentic web scraping — letting an LLM find the site's API structure instead of hand-writing selectors — plus pagination and persistence.
+Stack: Python, GPT-4o-mini, Playwright (MCP-style browser tools), Supabase/PostgreSQL.
+
+*Study project from a self-directed AI-engineering period — grounding, not production.*
 
 ## How it works
 
